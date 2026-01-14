@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gaming Tool</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #9b5cff;
+}
+
+nav button {
+  background: #9b5cff;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #111;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 0 30px rgba(155,92,255,0.2);
+}
+
+.price {
+  font-size: 48px;
+  color: #9b5cff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 12px 0;
+}
+
+.check { color: #00ff88; }
+.cross { color: #ff4d4d; }
+
+.buy {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 18px;
+  background: #9b5cff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">YourSite</div>
+  <nav>
+    <button>Login</button>
+  </nav>
+</header>
+
+<div class="card">
+  <h2>Lifetime Access</h2>
+  <div class="price">€25</div>
+
+  <ul>
+    <li class="check">✔ All Basic Features</li>
+    <li class="check">✔ Vehicle Spawner</li>
+    <li class="check">✔ LUA Support</li>
+    <li class="cross">✘ Money Drops</li>
+    <li class="cross">✘ Premium Bypass</li>
+  </ul>
+
+  <button class="buy">Purchase →</button>
+</div>
+
+</body>
+</html>
